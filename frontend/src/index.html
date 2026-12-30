@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atmos - Weather Forecast</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header class="top">
+
+            <div class="brand">
+                <span class="logo">☀</span>
+                <div>
+                    <h2>atmos<span>.</span></h2>
+                    <p>A little clarity for every day.</p>
+                </div>
+            </div>
+
+            <form class="search">
+                <span>⌕</span>
+                <input type="text" placeholder="Search for a city...">
+                <button type="submit">Search</button>
+            </form>
+
+        </header>
+
+        <div class="eyebrow">Your weather, at a glance</div>
+
+        <!-- Main Weather Section -->
+        <section class="hero">
+
+            <div class="card current">
+
+                <div class="eyebrow">Current weather</div>
+
+                <h1>Itahari, Nepal</h1>
+                <p class="date">Monday, December 30</p>
+
+                <div class="weather-info">
+
+                    <div class="weather-icon">⛅</div>
+
+                    <div>
+                        <div class="temperature">
+                            24<small>°C</small>
+                        </div>
+
+                        <p class="condition">Partly Cloudy</p>
+                        <p class="high-low">H: 27° · L: 18°</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Weather Highlights -->
+            <div class="card">
+
+                <div class="eyebrow">Today's highlights</div>
+
+                <div class="stats">
+
+                    <div class="stat">
+                        <p>💧 Humidity</p>
+                        <h3>65%</h3>
+                    </div>
+
+                    <div class="stat">
+                        <p>💨 Wind speed</p>
+                        <h3>12 km/h</h3>
+                    </div>
+
+                    <div class="stat">
+                        <p>🌡️ Feels like</p>
+                        <h3>26°C</h3>
+                    </div>
+
+                    <div class="stat">
+                        <p>🌧️ Rain chance</p>
+                        <h3>20%</h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Hourly Forecast -->
+        <div class="section-heading">
+            <h2>Hourly forecast</h2>
+            <span>Next 6 hours</span>
+        </div>
+
+        <section class="hourly">
+
+            <div class="hour">
+                <p>Now</p>
+                <span>☀️</span>
+                <h3>24°</h3>
+            </div>
+
+            <div class="hour">
+                <p>5 PM</p>
+                <span>🌤️</span>
+                <h3>23°</h3>
+            </div>
+
+            <div class="hour">
+                <p>6 PM</p>
+                <span>☁️</span>
+                <h3>22°</h3>
+            </div>
+
+            <div class="hour">
+                <p>7 PM</p>
+                <span>🌙</span>
+                <h3>21°</h3>
+            </div>
+
+            <div class="hour">
+                <p>8 PM</p>
+                <span>☁️</span>
+                <h3>20°</h3>
+            </div>
+
+            <div class="hour">
+                <p>9 PM</p>
+                <span>🌙</span>
+                <h3>19°</h3>
+            </div>
+
+        </section>
+
+        <!-- Weekly Forecast -->
+        <div class="section-heading">
+            <h2>7-day forecast</h2>
+            <span>Coming week</span>
+        </div>
+
+        <section class="bottom">
+
+            <div class="card">
+
+                <div class="eyebrow">Daily outlook</div>
+
+                <div class="week-row">
+                    <span>Today</span>
+                    <span>☀️</span>
+                    <span>18°</span>
+                    <strong>27°</strong>
+                </div>
+
+                <div class="week-row">
+                    <span>Tuesday</span>
+                    <span>🌤️</span>
+                    <span>17°</span>
+                    <strong>26°</strong>
+                </div>
+
+                <div class="week-row">
+                    <span>Wednesday</span>
+                    <span>☁️</span>
+                    <span>16°</span>
+                    <strong>25°</strong>
+                </div>
+
+                <div class="week-row">
+                    <span>Thursday</span>
+                    <span>🌧️</span>
+                    <span>17°</span>
+                    <strong>23°</strong>
+                </div>
+
+                <div class="week-row">
+                    <span>Friday</span>
+                    <span>🌤️</span>
+                    <span>18°</span>
+                    <strong>28°</strong>
+                </div>
+
+                <div class="week-row">
+                    <span>Saturday</span>
+                    <span>☀️</span>
+                    <span>19°</span>
+                    <strong>29°</strong>
+                </div>
+
+                <div class="week-row">
+                    <span>Sunday</span>
+                    <span>⛅</span>
+                    <span>18°</span>
+                    <strong>27°</strong>
+                </div>
+
+            </div>
+
+            <!-- Sunrise and Sunset -->
+            <div class="card sunlight">
+
+                <div>
+                    <div class="eyebrow">Daylight</div>
+                    <h2>Sunrise & sunset</h2>
+                </div>
+
+                <div class="sun-graphic">☀️</div>
+
+                <div class="sun-times">
+
+                    <div>
+                        <p>☀ Sunrise</p>
+                        <h3>6:42 AM</h3>
+                    </div>
+
+                    <div>
+                        <p>🌇 Sunset</p>
+                        <h3>5:15 PM</h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            Weather data dashboard · Built with HTML, CSS and JavaScript
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
